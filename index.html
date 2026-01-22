@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backstory Tyara Yustina</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            /* Update Warna Background: Pink gradasi Biru Putih */
+            background: linear-gradient(135deg, #fce7f3 0%, #dbeafe 50%, #ffffff 100%);
+            background-attachment: fixed;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 40px 0 rgba(219, 39, 119, 0.1);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #db2777; /* Warna Pink */
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #be185d, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-padding {
+            padding-top: 100px;
+            padding-bottom: 50px;
+        }
+
+        /* Animasi halus untuk card */
+        .glass-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px 0 rgba(219, 39, 119, 0.15);
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-md shadow-sm border-b border-pink-100">
+        <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+            <h1 class="text-xl font-bold text-pink-700 tracking-wider italic">TYARA YUSTINA</h1>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#data-pribadi" class="nav-link font-medium hover:text-pink-600">Data Pribadi</a>
+                <a href="#riwayat" class="nav-link font-medium hover:text-pink-600">Riwayat</a>
+                <a href="#capaian" class="nav-link font-medium hover:text-pink-600">Capaian</a>
+                <a href="#funfact" class="nav-link font-medium hover:text-pink-600">Funfact</a>
+                <a href="#akun" class="nav-link font-medium hover:text-pink-600">Akun</a>
+                <a href="#moto" class="nav-link font-medium hover:text-pink-600">Moto</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-2xl text-pink-700" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 flex flex-col p-4 space-y-4 shadow-xl">
+            <a href="#data-pribadi" onclick="toggleMenu()" class="block font-medium p-2 text-pink-700">Data Pribadi</a>
+            <a href="#riwayat" onclick="toggleMenu()" class="block font-medium p-2 text-pink-700">Riwayat</a>
+            <a href="#capaian" onclick="toggleMenu()" class="block font-medium p-2 text-pink-700">Capaian</a>
+            <a href="#funfact" onclick="toggleMenu()" class="block font-medium p-2 text-pink-700">Funfact</a>
+            <a href="#akun" onclick="toggleMenu()" class="block font-medium p-2 text-pink-700">Akun</a>
+            <a href="#moto" onclick="toggleMenu()" class="block font-medium p-2 text-pink-700">Moto</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex items-center justify-center pt-20 px-4">
+        <div class="max-w-4xl w-full flex flex-col md:flex-row items-center gap-12 glass-card p-8 md:p-12">
+            <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-pink-200 shadow-xl flex-shrink-0">
+                <img src="https://i.ibb.co.com/S4Dx9pPg/IMG-20231125-143908-610.webp" alt="Foto Tyara Yustina" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/400x400?text=Tyara+Yustina'">
+            </div>
+            <div class="text-center md:text-left">
+                <p class="text-pink-600 font-semibold mb-2">Selamat Datang di Portofolio Saya</p>
+                <h2 class="text-4xl md:text-6xl font-bold mb-4 gradient-text">Backstory Tyara Yustina</h2>
+                <p class="text-slate-600 leading-relaxed max-w-lg mb-6 text-lg italic">
+                    "Seseorang yang berusaha mencapai keseimbangan melalui ketenangan dan kerja keras."
+                </p>
+                <div class="flex gap-4 justify-center md:justify-start">
+                    <a href="#data-pribadi" class="bg-gradient-to-r from-pink-600 to-blue-600 text-white px-8 py-3 rounded-full hover:opacity-90 transition shadow-lg">Kenali Saya</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Data Pribadi Section -->
+    <section id="data-pribadi" class="section-padding max-w-6xl mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12 text-pink-800 drop-shadow-sm">Data Pribadi</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Data Personal -->
+            <div class="glass-card p-8">
+                <div class="flex items-center gap-4 mb-6 text-pink-700">
+                    <i class="fas fa-id-card text-3xl"></i>
+                    <h4 class="text-xl font-bold">Data Personal</h4>
+                </div>
+                <ul class="space-y-4 text-slate-700">
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Nama</span> <span class="w-2/3">: Tyara Yustina Hapsari</span></li>
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Tgl Lahir</span> <span class="w-2/3">: Magetan, 07 Juli 2007</span></li>
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Alamat</span> <span class="w-2/3">: Ds. Genilangit RT012/RW002, Poncol, Magetan</span></li>
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Usia</span> <span class="w-2/3">: 18 Tahun</span></li>
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Gender</span> <span class="w-2/3">: Perempuan</span></li>
+                    <li class="flex pb-2"><span class="w-1/3 font-semibold">Fisik</span> <span class="w-2/3">: 165 cm / 51 Kg</span></li>
+                </ul>
+            </div>
+            <!-- Data Keluarga -->
+            <div class="glass-card p-8">
+                <div class="flex items-center gap-4 mb-6 text-blue-600">
+                    <i class="fas fa-home text-3xl"></i>
+                    <h4 class="text-xl font-bold">Data Keluarga</h4>
+                </div>
+                <ul class="space-y-4 text-slate-700">
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Nama Ayah</span> <span class="w-2/3">: Yusup</span></li>
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Nama Ibu</span> <span class="w-2/3">: Sri Wahyuni</span></li>
+                    <li class="flex border-b border-pink-50 pb-2"><span class="w-1/3 font-semibold">Saudara</span> <span class="w-2/3">: 2 Orang</span></li>
+                    <li class="flex pb-2"><span class="w-1/3 font-semibold">Adik</span> <span class="w-2/3">: Andarelsa Destia Ayumi</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Riwayat Section -->
+    <section id="riwayat" class="section-padding bg-white/40">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 text-pink-900">Riwayat Pendidikan</h3>
+            <div class="space-y-6">
+                <div class="glass-card p-6 flex items-center gap-6 border-l-8 border-pink-600">
+                    <div class="bg-pink-100 p-4 rounded-full text-pink-600"><i class="fas fa-graduation-cap"></i></div>
+                    <div>
+                        <h4 class="font-bold">SMAN 1 Magetan</h4>
+                        <p class="text-slate-500">2023 - Sekarang</p>
+                    </div>
+                </div>
+                <div class="glass-card p-6 flex items-center gap-6 border-l-8 border-blue-500">
+                    <div class="bg-blue-100 p-4 rounded-full text-blue-500"><i class="fas fa-school"></i></div>
+                    <div>
+                        <h4 class="font-bold">MTsN 10 Magetan</h4>
+                        <p class="text-slate-500">2020 - 2023</p>
+                    </div>
+                </div>
+                <div class="glass-card p-6 flex items-center gap-6 border-l-8 border-pink-400">
+                    <div class="bg-pink-100 p-4 rounded-full text-pink-400"><i class="fas fa-book"></i></div>
+                    <div>
+                        <h4 class="font-bold">SDN Genilangit 1</h4>
+                        <p class="text-slate-500">2014 - 2020</p>
+                    </div>
+                </div>
+                <div class="glass-card p-6 flex items-center gap-6 border-l-8 border-blue-300">
+                    <div class="bg-blue-100 p-4 rounded-full text-blue-300"><i class="fas fa-child"></i></div>
+                    <div>
+                        <h4 class="font-bold">TK Tunas Harapan</h4>
+                        <p class="text-slate-500">2012 - 2014</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capaian Section -->
+    <section id="capaian" class="section-padding max-w-6xl mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12 text-pink-900">Capaian Prestasi</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="glass-card p-6 text-center border-b-4 border-yellow-400">
+                <i class="fas fa-trophy text-yellow-500 text-4xl mb-4"></i>
+                <h4 class="font-bold text-pink-900 mb-2">Juara 3</h4>
+                <p class="text-sm text-slate-600 italic">Olimpiade Sains & Matematika SMASA 2022</p>
+            </div>
+            <div class="glass-card p-6 text-center border-b-4 border-yellow-400">
+                <i class="fas fa-star text-yellow-500 text-4xl mb-4"></i>
+                <h4 class="font-bold text-pink-900 mb-2">Juara 1</h4>
+                <p class="text-sm text-slate-600 italic">Olimpiade Sains HUT SMAN 1 Kawedanan</p>
+            </div>
+            <div class="glass-card p-6 text-center border-b-4 border-blue-400">
+                <i class="fas fa-medal text-slate-400 text-4xl mb-4"></i>
+                <h4 class="font-bold text-pink-900 mb-2">Medali Perunggu</h4>
+                <p class="text-sm text-slate-600 italic">MCR&LRP Universitas Negeri Surabaya 2024</p>
+            </div>
+            <div class="glass-card p-6 text-center border-b-4 border-pink-400">
+                <i class="fas fa-award text-pink-500 text-4xl mb-4"></i>
+                <h4 class="font-bold text-pink-900 mb-2">Juara 2</h4>
+                <p class="text-sm text-slate-600 italic">NuBo UNESA PSDKU Magetan 2025</p>
+            </div>
+            <div class="glass-card p-6 text-center md:col-span-2 border-b-4 border-blue-200">
+                <i class="fas fa-certificate text-blue-400 text-4xl mb-4"></i>
+                <h4 class="font-bold text-pink-900 mb-2">Juara Harapan 2</h4>
+                <p class="text-sm text-slate-600 italic">Olimpiade Matematika 2023 (Milad 45 MAN 2 Magetan)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funfact Section -->
+    <section id="funfact" class="section-padding bg-gradient-to-r from-pink-800 to-blue-900 text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12">Fun Facts About Me</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/20 hover:bg-white/20 transition">
+                    <i class="fas fa-palette text-pink-300 text-3xl mb-4"></i>
+                    <h4 class="font-bold mb-2">Warna Favorit</h4>
+                    <p class="text-sm text-slate-100">Biru: Simbol ketenangan dan keseimbangan hidup bagi saya.</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/20 hover:bg-white/20 transition">
+                    <i class="fas fa-utensils text-yellow-300 text-3xl mb-4"></i>
+                    <h4 class="font-bold mb-2">Makanan</h4>
+                    <p class="text-sm text-slate-100">Nasi goreng, mie ayam, dan ayam geprek.</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/20 hover:bg-white/20 transition">
+                    <i class="fas fa-cocktail text-blue-300 text-3xl mb-4"></i>
+                    <h4 class="font-bold mb-2">Minuman</h4>
+                    <p class="text-sm text-slate-100">Es teler, ice lemon tea, dan es dawet ayu.</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/20 hover:bg-white/20 transition">
+                    <i class="fas fa-heart text-pink-400 text-3xl mb-4"></i>
+                    <h4 class="font-bold mb-2">Karakter</h4>
+                    <p class="text-sm text-slate-100">Sabar, suka masak sendiri, tapi terkadang malas makan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Akun Section -->
+    <section id="akun" class="section-padding max-w-4xl mx-auto px-4">
+        <div class="glass-card p-10 text-center">
+            <h3 class="text-3xl font-bold mb-8 text-pink-900">Hubungi Saya</h3>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="https://wa.me/6283166433347" target="_blank" class="flex items-center justify-center gap-3 bg-green-500 text-white px-8 py-4 rounded-xl hover:bg-green-600 transition shadow-lg w-full sm:w-auto">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                    <div class="text-left">
+                        <p class="text-xs opacity-80">WhatsApp</p>
+                        <p class="font-bold">0831-6643-3347</p>
+                    </div>
+                </a>
+                <a href="https://instagram.com/raaystna" target="_blank" class="flex items-center justify-center gap-3 bg-gradient-to-tr from-pink-500 via-purple-500 to-indigo-600 text-white px-8 py-4 rounded-xl hover:opacity-90 transition shadow-lg w-full sm:w-auto">
+                    <i class="fab fa-instagram text-2xl"></i>
+                    <div class="text-left">
+                        <p class="text-xs opacity-80">Instagram</p>
+                        <p class="font-bold">@raaystna</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moto Section -->
+    <section id="moto" class="section-padding mb-20">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold text-pink-900 mb-8">My Moto</h3>
+            <div class="space-y-6">
+                <div class="glass-card p-8 italic text-xl md:text-2xl text-pink-700 font-semibold border-t-4 border-pink-400">
+                    "Study hard ✍🏻, Pray hard 🤲🏻, Istirahard ✌🏻"
+                </div>
+                <div class="glass-card p-8 italic text-xl md:text-2xl text-blue-700 font-semibold border-t-4 border-blue-400">
+                    "And one day I am gonna grow wings 🧚🏻✨"
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pink-900 text-white py-8 text-center border-t border-pink-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="font-medium tracking-wide">TYARA YUSTINA HAPSARI</p>
+            <p class="text-sm opacity-70 mt-2">&copy; 2025 Backstory Tyara Yustina. Dibuat dengan penuh dedikasi.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth reveal animation sederhana
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'all 0.6s ease-out';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
